@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box; 
+}       
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+}
+
+#hero{
+    color: #fff;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+}
+
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 40px;
+    color: #fff;
+}
+
+#nav a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+}
+
+#heading {
+    margin-top: 50px;
+
+}
+
+#heading h1 {
+    margin-left: 30px;
+    opacity: .6;
+    line-height: 1;
+    font-size: 10vw;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+#heading #secondh1 {
+    margin-left:  140px;
+}
+
+.blocktext{
+    width: fit-content;
+}
+
+
+ .blocktext h5 {
+    text-transform: uppercase;
+    front-size: 16px;
+    text-align: right;
+ }
+
+ #smallheading {
+    margin-top: 50px;
+    padding-right: 30px;
+ }
+
+ #smallheading h5 {
+    text-transform: uppercase;
+    margin-top: 10px;
+    font-size: 1vw;
+    text-align: right;
+ }
+
+ #herofooter{
+    padding: 0 2vw;
+    width: 100%;
+    position: absolute;
+    bottom: 2%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ #herofooter a{
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+ }
+
+ #herofooter #iconset{
+    display: flex;
+    gap: 5px;
+ }
+
+ #herofooter .circle{
+    display: flex;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #888;
+ }
+
+ #second{
+    color: #fff;
+    padding-right: 10vw;
+    padding-top: 150px;
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+ }
+
+ .elem{
+   position: relative;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1.5vw .5vw;
+    padding-right: 0;
+    border-top: 2px solid #888;
+ }
+
+ .elem h1 {
+    text-transform: uppercase;
+    font-size: 7vw;
+    opacity: .8;
+ }
+
+ .elemlast{
+    border-bottom: 2px solid #888;
+ }
+
+ .elem img{
+   display: none;
+   height: 130%;
+   z-index: 999;
+   position: absolute;
+}
+
+#about{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 50px;
+   color: #fff;
+   padding: 10vw 10vw;
+   padding-left: 35vw;
+   width: 100%;
+   background-color: black;
+}
+
+#textabout {
+   width: 80%;
+}
+
+#about img {
+    width: 200px;
+}
+
+
+
